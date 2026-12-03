@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#000000">
+<meta name="color-scheme" content="dark">
+<title>Личный сайт</title>
+<meta name="description" content="Личный сайт: обо мне, друзья, цитаты, блог и контакты.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='32' fill='%23000'/%3E%3Ctext x='32' y='44' font-size='36' text-anchor='middle' fill='%23c9a45c' font-family='Georgia,serif'%3E%D0%90%3C/text%3E%3C/svg%3E">
+<script>document.documentElement.classList.add('js')</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<!-- Шрифты грузятся без блокировки отрисовки; заставка ждёт их в main.js -->
+<link id="gf" rel="stylesheet" media="print" onload="this.media='all';this.dataset.l=1" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Manrope:wght@400;500&display=swap">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Manrope:wght@400;500&display=swap"></noscript>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div class="pre" id="pre" aria-hidden="true"><span id="pre-m"></span><i></i></div>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<symbol id="i-home" viewBox="0 0 24 24"><path d="M3 11l9-8 9 8M5 9.5V20h14V9.5"/></symbol>
+<symbol id="i-user" viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 4-6 8-6s8 2 8 6"/></symbol>
+<symbol id="i-users" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.5"/><path d="M2 20c0-3.5 3-5.5 7-5.5s7 2 7 5.5"/><circle cx="17" cy="9" r="2.5"/><path d="M18 14.5c2.5.3 4 2 4 4.5"/></symbol>
+<symbol id="i-quote" viewBox="0 0 24 24"><path d="M10 11H6a1 1 0 01-1-1V7a1 1 0 011-1h3a1 1 0 011 1v6c0 2.667-1.333 4.333-4 5M19 11h-4a1 1 0 01-1-1V7a1 1 0 011-1h3a1 1 0 011 1v6c0 2.667-1.333 4.333-4 5"/></symbol>
+<symbol id="i-book" viewBox="0 0 24 24"><path d="M4 4h12a4 4 0 014 4v12H8a4 4 0 01-4-4V4zM8 9h8M8 13h5"/></symbol>
+<symbol id="i-phone" viewBox="0 0 24 24"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 005 5L15 13l5 2v4a2 2 0 01-2 2A16 16 0 013 6a2 2 0 012-2"/></symbol>
+<symbol id="i-telegram" viewBox="0 0 24 24"><path d="M15 10l-4 4 6 6 4-16-18 7 4 2 2 6 3-4"/></symbol>
+<symbol id="i-instagram" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><path d="M17.5 6.5h.01"/></symbol>
+<symbol id="i-mail" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></symbol>
+<symbol id="i-heart" viewBox="0 0 24 24"><path d="M19.5 12.572L12 20l-7.5-7.428a5 5 0 1 1 7.5-6.566 5 5 0 1 1 7.5 6.572"/></symbol>
+<symbol id="i-close" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></symbol>
+<symbol id="i-next" viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></symbol>
+</defs></svg>
+
+<header class="hd" id="hd">
+  <div class="wrap">
+    <div class="hd-brand">
+      <a href="#home" class="logo" id="logo" aria-label="На главную"></a>
+      <img src="img/logo.png" class="hd-logo" alt="Logo">
+    </div>
+    <button class="tgb" id="tg-open" type="button" data-open="tg" aria-label="Написать мне в Telegram" aria-haspopup="dialog" aria-controls="tg">
+      <svg class="i" aria-hidden="true"><use href="#i-telegram"/></svg>
+    </button>
+  </div>
+  <div class="bar" id="bar"></div>
+</header>
+
+<main>
+<section class="hero" id="home">
+  <div class="highway"></div>
+  <div class="city"></div>
+  <div class="car"><img src="img/3.png" alt="Daewoo Nexia 2"></div>
+  <div class="wheel">
+    <img src="img/4.png" class="back-wheel" alt="">
+    <img src="img/4.png" class="front-wheel" alt="">
+  </div>
+  <div class="hero-copy">
+    <p class="hero-copy__role" id="hero-role"></p>
+    <h1 class="hero-copy__title" id="hero-title"></h1>
+    <p class="hero-copy__sub" id="hero-sub"></p>
+    <span class="hero-copy__status" id="hero-status"></span>
+  </div>
+</section>
+
+  <section class="sec" id="about"><div class="wrap">
+    <div class="sh rv"><h2>Обо мне</h2></div>
+    <div class="about">
+      <div class="pt rv"><div class="pw"><img id="portrait" alt="Портрет" width="800" height="1000" loading="lazy" decoding="async"></div></div>
+      <div class="ab-text">
+        <div id="about-text" class="rv"></div>
+        <dl class="facts rv" id="facts"></dl>
+        <div class="stats rv" id="stats"></div>
+      </div>
+    </div>
+  </div></section>
+
+  <section class="sec" id="friends"><div class="wrap">
+    <div class="sh rv"><h2>Мои друзья</h2><p>Люди, благодаря которым всё это имеет смысл.</p></div>
+    <div class="fg" id="fg"></div>
+  </div></section>
+
+  <section class="sec" id="quotes"><div class="wrap">
+    <div class="sh rv"><h2>Цитаты</h2><p>Мысли, которые родились в дороге. Двойное касание по фото — лайк.</p></div>
+    <div class="qg" id="qg"></div>
+  </div></section>
+
+  <section class="sec" id="blog"><div class="wrap">
+    <div class="sh rv"><h2>Личный блог</h2><p>Небольшие заметки о дороге, свете и привычках.</p></div>
+    <div class="bl" id="bl"></div>
+  </div></section>
+
+  <section class="sec contact" id="contact">
+    <div class="rings" aria-hidden="true"><i></i><i></i><i></i></div>
+    <div class="wrap">
+      <div class="sh rv"><h2 id="c-title"></h2></div>
+      <p class="c-text rv" id="c-text"></p>
+      <a class="c-call rv" id="c-phone">
+        <span class="c-ic"><svg class="i" aria-hidden="true"><use href="#i-phone"/></svg></span>
+        <span class="c-num" id="c-num"></span>
+      </a>
+      <p class="c-line rv"><a id="c-mail"></a><span id="c-city"></span></p>
+      <div class="soc rv" id="soc"></div>
+      <div class="rv"><button class="btn" type="button" data-open="tg">Написать в Telegram</button></div>
+      <p class="copy" id="copy"></p>
+    </div>
+  </section>
+</main>
+
+<footer class="ft"><nav class="dock" id="dock" aria-label="Быстрая навигация"></nav></footer>
+
+<!-- Боковая панель: форма обратной связи (отправка в Telegram-бота) -->
+<div class="ov side" id="tg" role="dialog" aria-modal="true" aria-labelledby="tg-title" aria-hidden="true">
+  <aside class="drawer">
+    <button class="cl" type="button" data-close aria-label="Закрыть"><svg class="i" aria-hidden="true"><use href="#i-close"/></svg></button>
+    <div class="dw">
+      <p class="eyebrow st" style="--i:0">Telegram</p>
+      <h3 id="tg-title" class="st" style="--i:1">Напишите мне</h3>
+      <p class="dw-sub st" style="--i:2">Сообщение придёт прямо мне в Telegram. Отвечу лично.</p>
+      <form id="tg-form" novalidate>
+        <div class="fld st" style="--i:3">
+          <label for="f-name">Ваше имя</label>
+          <input id="f-name" name="name" type="text" maxlength="60" autocomplete="name" autocapitalize="words" placeholder="Как к вам обращаться" required>
+          <span class="err" id="e-name"></span>
+        </div>
+        <div class="fld st" style="--i:4">
+          <label for="f-user">Telegram username</label>
+          <div class="at"><span aria-hidden="true">@</span><input id="f-user" name="username" type="text" maxlength="40" autocomplete="off" autocapitalize="none" autocorrect="off" spellcheck="false" placeholder="username" required></div>
+          <span class="err" id="e-user"></span>
+        </div>
+        <div class="fld st" style="--i:5">
+          <div class="lrow"><label for="f-msg">Сообщение</label><span class="cnt" id="f-cnt">0 / 1000</span></div>
+          <textarea id="f-msg" name="message" rows="5" maxlength="1000" placeholder="О чём хотите рассказать?" required></textarea>
+          <span class="err" id="e-msg"></span>
+        </div>
+        <input class="hp" type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
+        <div class="st" style="--i:6"><button class="btn sub" id="f-send" type="submit"><svg class="i" aria-hidden="true"><use href="#i-telegram"/></svg><span>Отправить</span></button></div>
+        <p class="fs" id="f-status" role="status" aria-live="polite"></p>
+      </form>
+    </div>
+  </aside>
+</div>
+
+<!-- Блог: полная запись -->
+<div class="ov" id="pv" role="dialog" aria-modal="true" aria-label="Запись блога" aria-hidden="true">
+  <div class="sheet" id="sheet">
+    <button class="cl" type="button" data-close aria-label="Закрыть"><svg class="i" aria-hidden="true"><use href="#i-close"/></svg></button>
+    <article class="sc" id="sc">
+      <div class="pc" id="pv-cover"></div>
+      <p class="meta" id="pv-meta"></p><h3 id="pv-title"></h3><div class="tags" id="pv-tags"></div><div class="body" id="pv-body"></div>
+    </article>
+  </div>
+</div>
+
+<script defer src="js/data/profile.js"></script>
+<script defer src="js/data/friends.js"></script>
+<script defer src="js/data/quotes.js"></script>
+<script defer src="js/data/blog.js"></script>
+<script defer src="js/main.js"></script>
+</body>
+</html>
